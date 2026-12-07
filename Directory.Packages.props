@@ -17,7 +17,7 @@
       하위 xunit.v3.* 는 이 패키지와 따로 올리지 않습니다.
     -->
     <PackageVersion Include="Xunit.v3" Version="4.0.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
 
     <!--
       xunit.v3.runner.common 4.0.3 가 Microsoft.Win32.Registry 를 정확한 버전 [5.0.0] 으로 요구합니다.
