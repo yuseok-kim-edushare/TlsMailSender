@@ -16,7 +16,7 @@
       assert, common, extensibility.core, runner.common, runner.inproc.console 도 같은 버전으로 고정됩니다.
       하위 xunit.v3.* 는 이 패키지와 따로 올리지 않습니다.
     -->
-    <PackageVersion Include="Xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="Xunit.v3" Version="4.0.4" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
 
     <!--
@@ -38,7 +38,7 @@
       세 패키지는 xunit.v3.core.mtp-v2 4.0.3 이 가져옵니다.
       현재 최신 안정 버전 2.5.2 는 범위 안입니다. 3.0.0 이상은 상위 패키지가 상한을 올리기 전에는 선택할 수 없습니다.
     -->
-    <PackageVersion Include="Microsoft.Testing.Platform" Version="2.5.2" />
+    <PackageVersion Include="Microsoft.Testing.Platform" Version="2.5.3" />
 
     <!--
       전이 의존성 핀. outdated 전이 패키지 중 상위 패키지 최소 버전보다 높은 최신 안정 버전입니다.
